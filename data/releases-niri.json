@@ -86,5 +86,13 @@
       "ISO": "https://download.churroslinux.org/ChurrOS-1.5.7-niri-x86_64.iso",
       "torrent": ""
     }
+  },
+  {
+    "version": "1.6",
+    "date": "2026-12-02",
+    "url": {
+      "ISO": "https://download.churroslinux.org/ChurrOS-1.6-niri-x86_64.iso",
+      "torrent": ""
+    }
   }
 ]
